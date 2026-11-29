@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - VisorView</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #2980b9; margin-top: 30px; font-size: 1.4em; }
+        .disclaimer-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffeeba;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        .disclaimer-box h2 { color: #856404; margin-top: 0; }
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <h1>Privacy Policy for VisorView</h1>
+    <p><strong>Last Updated:</strong> November 29, 2026</p>
+
+    <p>VisorView ("the App") is provided by <strong>devararendy</strong> as a tool for mirroring your phone's screen, or a computer's screen shared from a web browser, to FPV goggles connected to your phone with a USB cable. This page informs you of our policies regarding the collection, use, and disclosure of personal information for anyone using our service.</p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p><strong>We do not collect, store, or transmit any of your personal data to the developer or to any developer-operated server. The App contains no analytics, advertising, or tracking SDKs, and it does not require an account.</strong> All processing happens locally on your device. Screen content is sent only over the USB cable to the goggles you connected and, when you use "Share from a computer", only across your local network between your own computer and your phone. <strong>Video and audio are processed in volatile memory for immediate display or playback and are never saved to storage or uploaded.</strong></p>
+
+    <h2>2. Permissions and Data Usage</h2>
+    <p>To provide its core functionality, the App uses the following permissions:</p>
+    <ul>
+        <li><strong>Screen Capture (Media Projection):</strong> Used to capture your phone's screen when you tap "Start mirroring". Android always asks for your permission before capture begins, and asks again for every session. Captured frames are encoded to H.264 on your phone and sent only over USB to your goggles. Content protected by copy protection (DRM) is shown as a black picture by Android and cannot be captured.</li>
+        <li><strong>USB Host (OTG):</strong> Used to detect your goggles when they are plugged in and to send video to them. Android asks for your permission before the App can access the USB device.</li>
+        <li><strong>Network (Local &amp; Internet):</strong> Used only by the optional "Share from a computer" feature. When you start it, the App runs a small web server on your phone and shows its local address. You open that address in a browser on a computer on the same Wi-Fi network (or connected to your phone's hotspot), and the browser sends its screen to your phone using WebRTC. In detail:
+            <ul>
+                <li><strong>Local network only:</strong> The connection is made directly between your computer and your phone. The App does not use STUN, TURN, relay, or any other external servers, and the shared screen never leaves your local network.</li>
+                <li><strong>Encrypted:</strong> The web page and the connection setup use HTTPS with a self-signed certificate generated on your device, and the WebRTC media stream is encrypted. Your browser will show a one-time certificate warning, which is normal for a device on a local network.</li>
+                <li><strong>PIN-protected:</strong> A 6-digit PIN shown in the App, in the notification and on the goggles is required before any computer can start sharing. After 5 wrong attempts, PIN entry is locked for 30 seconds.</li>
+                <li><strong>Network state and Wi-Fi state:</strong> Used to find your phone's local IP address so the App can show it to you, and to keep the Wi-Fi connection in low-latency mode while sharing.</li>
+            </ul>
+        </li>
+        <li><strong>Audio Settings:</strong> If you choose "Share audio" in the browser, the computer's sound is played through your phone's speaker or connected earphones. The App does not use the microphone and does not record any audio.</li>
+        <li><strong>Notifications &amp; Foreground Service:</strong> Used to show a persistent notification while mirroring or sharing is running, so you always know when your screen is being captured or the local server is active. The notification includes a Stop button.</li>
+        <li><strong>Wake Lock:</strong> Used to keep the phone awake (with the screen dimmed) during mirroring, because Android stops screen capture when the phone locks.</li>
+    </ul>
+    <p>The App does <strong>not</strong> request access to your camera, microphone, location, contacts, photos, files, phone number, or device identifiers.</p>
+
+    <h2>3. Data Stored on Your Device</h2>
+    <ul>
+        <li><strong>Settings:</strong> Your preferences (resolution, frame rate, bitrate, and similar options) are stored locally in the App's private storage. They may be included in Android's system backup to your Google account if you have device backup enabled; this backup is handled by Google under your account settings and is not accessible to the developer.</li>
+        <li><strong>Security Certificate:</strong> The self-signed certificate used by "Share from a computer" is stored in the App's private storage and is excluded from backups.</li>
+        <li><strong>Recordings:</strong> None. The App never saves screen content, video, or audio to your device.</li>
+        <li><strong>Logs:</strong> Statistics shown in the App are kept in memory only. Technical diagnostic messages may be written to Android's system log on your device; they are not sent anywhere by the App.</li>
+    </ul>
+
+    <div class="disclaimer-box">
+        <h2>4. IMPORTANT: Disclaimer of Liability and Safe Use</h2>
+        <p>VisorView is a tool intended for use with FPV goggles as an external display. By using this App, you agree to the following:</p>
+        <ul>
+            <li><strong>Safe Use:</strong> Goggles block your view of your surroundings. Only use them while seated in a safe place. Never use them while walking, driving, operating machinery, or flying a vehicle.</li>
+            <li><strong>User Responsibility:</strong> You are responsible for the content you mirror or share, and for making sure you have the right to view it.</li>
+            <li><strong>Network Use:</strong> Only use "Share from a computer" on networks you trust, and do not share the PIN with people you do not want to send content to your goggles.</li>
+            <li><strong>Third-Party Hardware and Software:</strong> The App depends on hardware and community software (such as WTFOS and the "dji-moonlight-shim" package) that is not made by the developer. Installing such software on your goggles is at your own risk.</li>
+            <li><strong>No Affiliation:</strong> VisorView is an independent app. It is not affiliated with, endorsed by, or sponsored by DJI or the Moonlight project. All trademarks belong to their respective owners.</li>
+            <li><strong>Limitation of Liability:</strong> The developer shall not be held responsible for any damage to devices, personal injury, data loss, or other harm resulting from the use of this application.</li>
+        </ul>
+    </div>
+
+    <h2>5. Third-Party Services</h2>
+    <p>The App is distributed through Google Play. Google may collect information as part of providing the Play Store, under its own privacy policy. The App includes the open-source WebRTC library, which runs entirely on your device and does not contact any external server. You can find Google's privacy policy here:</p>
+    <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    </ul>
+
+    <h2>6. Children’s Privacy</h2>
+    <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children, and the App collects no personal information from anyone.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time, for example if new features such as in-app purchases are added. Any changes will be published on this page with a new "Last Updated" date. You are advised to review this page periodically for any changes.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <strong>dage.rendy@gmail.com</strong>.</p>
+
+    <footer>
+        &copy; 2026 VisorView
+    </footer>
+
+</body>
+</html>
